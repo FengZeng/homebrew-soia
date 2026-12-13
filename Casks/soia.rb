@@ -1,16 +1,16 @@
 cask "soia" do
-
   arch arm: "arm64", intel: "x64"
 
-  version "0.2.10"
-
-  sha256 arm:   "9cd01a89e6fbb693c2bdef25e4f3c004528b81e42786759cb4d8f226b6a3516c",
-         intel: "1ce02d08acca9f5604de2c630f8302233fa13a2e00132e8b61986545ac937672"
+  version "0.2.15"
+  sha256 arm:   "845b56d566c2fa343f4b1fcfd7aa3ff400bd167d52927f0c17a6bf96e34d0062",
+         intel: "8454b0f5b53e9c7d8a750eecbaa57e37775eb3f6cf14354f3c4fc699ee09dc2c"
 
   url "https://github.com/FengZeng/soia/releases/download/v#{version}/Soia-v#{version}-macOS-#{arch}.dmg"
   name "Soia"
-  desc "High-performance cross-platform media player with HDR/Dolby Vision, WebDAV/DLNA/SMB streaming, dual subtitles, and browser remote control"
+  desc "Media player with HDR, Dolby Vision, dual subtitles, and network streaming"
   homepage "https://github.com/FengZeng/soia"
+
+  depends_on :macos
 
   app "Soia.app"
 
