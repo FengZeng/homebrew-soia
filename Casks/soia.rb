@@ -1,9 +1,9 @@
 cask "soia" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.2.15"
-  sha256 arm:   "845b56d566c2fa343f4b1fcfd7aa3ff400bd167d52927f0c17a6bf96e34d0062",
-         intel: "8454b0f5b53e9c7d8a750eecbaa57e37775eb3f6cf14354f3c4fc699ee09dc2c"
+  version "0.2.16"
+  sha256 arm:   "8fa58dee30f18a3d974d7465881698391846052a2c4eaf7197f3ade53c18ecfb",
+         intel: "1f6b8851c7738352cfaa9f0a7ea4ad77c6e84d7c20874104dcaee03c3c6e7379"
 
   url "https://github.com/FengZeng/soia/releases/download/v#{version}/Soia-v#{version}-macOS-#{arch}.dmg"
   name "Soia"
